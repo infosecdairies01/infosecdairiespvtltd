@@ -9,11 +9,11 @@ export const Route = createFileRoute("/contact")({
   component: Contact,
   head: () => ({
     meta: [
-      { title: "Contact | InfoSecDiaries Pvt Ltd" },
+      { title: "Contact | InfosecDairies Pvt Ltd" },
       {
         name: "description",
         content:
-          "Get in touch with InfoSecDiaries for penetration testing, SOC services and security consulting.",
+          "Get in touch with InfosecDairies for penetration testing, SOC services and security consulting.",
       },
     ],
   }),

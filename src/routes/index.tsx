@@ -16,11 +16,11 @@ export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
     meta: [
-      { title: "InfoSecDiaries | Cybersecurity for the Modern Enterprise" },
+      { title: "InfosecDairies | Cybersecurity for the Modern Enterprise" },
       {
         name: "description",
         content:
-          "InfoSecDiaries Pvt Ltd delivers penetration testing, threat hunting, and 24/7 SOC services to defend modern enterprises.",
+          "InfosecDairies Pvt Ltd delivers penetration testing, threat hunting, and 24/7 SOC services to defend modern enterprises.",
       },
     ],
   }),
@@ -127,7 +127,7 @@ function Index() {
               <span className="text-gradient">modern enterprise</span>.
             </h1>
             <p className="mt-6 text-base md:text-lg text-muted-foreground max-w-xl">
-              InfoSecDiaries Private Limited partners with security teams to deliver offensive
+              InfosecDairies Private Limited partners with security teams to deliver offensive
               testing, managed detection, and platforms that train the next generation of defenders.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -149,7 +149,7 @@ function Index() {
           <div className="flex items-center justify-center">
             <img
               src={logo}
-              alt="InfoSecDiaries logo"
+              alt="InfosecDairies logo"
               className="w-64 h-64 md:w-80 md:h-80"
             />
           </div>
@@ -300,7 +300,7 @@ function Index() {
           <div className="grid gap-14 lg:grid-cols-2 lg:gap-20">
             <div>
               <p className="text-xs font-semibold uppercase tracking-widest text-teal-700">
-                Why InfoSecDiaries
+                Why InfosecDairies
               </p>
               <h2 className="mt-2 text-3xl font-bold text-slate-900 md:text-4xl">
                 Questions teams ask before they engage
