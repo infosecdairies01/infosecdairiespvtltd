@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteHeader, SiteFooter } from "@/components/site-chrome";
+import { SITE_NAME, seoHead } from "@/lib/seo";
 import { CheckCircle2, Linkedin, Mail, MapPin } from "lucide-react";
 import { useState } from "react";
 import { submitContact } from "@/lib/actions/submitContact";
@@ -7,16 +8,14 @@ import { ZodError } from "zod";
 
 export const Route = createFileRoute("/contact")({
   component: Contact,
-  head: () => ({
-    meta: [
-      { title: "Contact | InfosecDairies Pvt Ltd" },
-      {
-        name: "description",
-        content:
-          "Get in touch with InfosecDairies for penetration testing, SOC services and security consulting.",
-      },
-    ],
-  }),
+  head: () =>
+    seoHead({
+      title: `Contact | ${SITE_NAME} Pvt Ltd`,
+      description:
+        `Get in touch with ${SITE_NAME} for penetration testing, SOC services and security consulting.`,
+      path: "/contact",
+      pageType: "ContactPage",
+    }),
 });
 
 const dialCodes = [

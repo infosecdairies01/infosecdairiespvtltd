@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader, SiteFooter } from "@/components/site-chrome";
+import { SITE_NAME, seoHead } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 import {
   Accordion,
@@ -14,16 +15,13 @@ import { ArrowRight, ChevronRight, ExternalLink } from "lucide-react";
 
 export const Route = createFileRoute("/")({
   component: Index,
-  head: () => ({
-    meta: [
-      { title: "InfosecDairies | Cybersecurity for the Modern Enterprise" },
-      {
-        name: "description",
-        content:
-          "InfosecDairies Pvt Ltd delivers penetration testing, threat hunting, and 24/7 SOC services to defend modern enterprises.",
-      },
-    ],
-  }),
+  head: () =>
+    seoHead({
+      title: `${SITE_NAME} | Cybersecurity for the Modern Enterprise`,
+      description:
+        `${SITE_NAME} Pvt Ltd delivers penetration testing, threat hunting, and 24/7 SOC services to defend modern enterprises.`,
+      path: "/",
+    }),
 });
 
 const homeServices = [

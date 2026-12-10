@@ -1,17 +1,18 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader, SiteFooter } from "@/components/site-chrome";
+import { SITE_NAME, seoHead } from "@/lib/seo";
 import { ArrowRight, ShieldCheck, Users, Beaker, BookOpen, Target, Layers } from "lucide-react";
 
 export const Route = createFileRoute("/product")({
   component: Platforms,
-  head: () => ({
-    meta: [
-      { title: "Platforms | MySocLabs & BlueTeamers | InfosecDairies" },
-      { name: "description", content: "Discover MySocLabs and BlueTeamers, InfosecDairies' platforms for SOC analyst training and the defensive security community." },
-      { property: "og:title", content: "Platforms | MySocLabs & BlueTeamers" },
-      { property: "og:description", content: "Training and community platforms for the next generation of cyber defenders." },
-    ],
-  }),
+  head: () =>
+    seoHead({
+      title: `Platforms | MySocLabs & BlueTeamers | ${SITE_NAME}`,
+      description:
+        `Discover MySocLabs and BlueTeamers, ${SITE_NAME}' platforms for SOC analyst training and the defensive security community.`,
+      path: "/product",
+      pageType: "CollectionPage",
+    }),
 });
 
 const platforms = [
