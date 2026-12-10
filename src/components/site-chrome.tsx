@@ -30,7 +30,7 @@ export function SiteHeader({ variant = "default" }: { variant?: "default" | "lig
     >
       <div className="mx-auto max-w-7xl px-6 h-16 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2.5 group">
-          <img src={logo} alt="InfoSecDiaries" className="h-9 w-9 transition" />
+          <img src={logo} alt="InfosecDairies" className="h-9 w-9 transition" />
           <div className="leading-tight">
             <div
               className={cn(
@@ -38,7 +38,7 @@ export function SiteHeader({ variant = "default" }: { variant?: "default" | "lig
                 light ? "text-neutral-900" : "text-white",
               )}
             >
-              InfosecDiaries
+              InfosecDairies
             </div>
             <div
               className={cn(
@@ -190,7 +190,7 @@ export function SiteFooter({
             >
               <span className="text-gradient">Infosec</span>
               <span className={cn(light && "text-neutral-900", darkGrey && "text-neutral-200")}>
-                Diaries Pvt Ltd
+                Dairies Pvt Ltd
               </span>
             </div>
           </div>
@@ -303,7 +303,7 @@ export function SiteFooter({
             !light && !darkGrey && "text-muted-foreground",
           )}
         >
-          <span>© {new Date().getFullYear()} InfoSecDiaries Private Limited. All rights reserved</span>
+          <span>© {new Date().getFullYear()} InfosecDairies Private Limited. All rights reserved</span>
           
         </div>
       </div>

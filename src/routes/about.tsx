@@ -6,11 +6,11 @@ export const Route = createFileRoute("/about")({
   component: About,
   head: () => ({
     meta: [
-      { title: "About | InfoSecDiaries Pvt Ltd" },
+      { title: "About | InfosecDairies Pvt Ltd" },
       {
         name: "description",
         content:
-          "InfoSecDiaries Private Limited is a cybersecurity firm built by ethical hackers protecting modern enterprises.",
+          "InfosecDairies Private Limited is a cybersecurity firm built by ethical hackers protecting modern enterprises.",
       },
     ],
   }),
@@ -48,7 +48,7 @@ function About() {
       <section className="bg-[#007979] py-16 md:py-20">
         <div className="mx-auto max-w-3xl px-6 text-center">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-teal-100">
-            About InfoSecDiaries
+            About InfosecDairies
           </p>
           <h1 className="mt-4 text-4xl font-bold leading-tight text-white md:text-5xl">
             Built by practitioners.
@@ -68,7 +68,7 @@ function About() {
             <div>
               <h2 className="text-2xl font-bold text-slate-900 md:text-3xl">Who we are</h2>
               <p className="mt-5 text-base leading-relaxed text-slate-600 md:text-lg">
-                InfoSecDiaries Private Limited was founded by ethical hackers who were tired of
+                InfosecDairies Private Limited was founded by ethical hackers who were tired of
                 checkbox security. Today we partner with fintechs, SaaS platforms, healthcare, and
                 critical infrastructure teams across India and beyond.
               </p>

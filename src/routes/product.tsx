@@ -6,8 +6,8 @@ export const Route = createFileRoute("/product")({
   component: Platforms,
   head: () => ({
     meta: [
-      { title: "Platforms | MySocLabs & BlueTeamers | InfoSecDiaries" },
-      { name: "description", content: "Discover MySocLabs and BlueTeamers, InfoSecDiaries' platforms for SOC analyst training and the defensive security community." },
+      { title: "Platforms | MySocLabs & BlueTeamers | InfosecDairies" },
+      { name: "description", content: "Discover MySocLabs and BlueTeamers, InfosecDairies' platforms for SOC analyst training and the defensive security community." },
       { property: "og:title", content: "Platforms | MySocLabs & BlueTeamers" },
       { property: "og:description", content: "Training and community platforms for the next generation of cyber defenders." },
     ],

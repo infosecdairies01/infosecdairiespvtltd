@@ -8,7 +8,7 @@ export const Route = createFileRoute("/services")({
   component: Services,
   head: () => ({
     meta: [
-      { title: "Services | InfoSecDiaries Pvt Ltd" },
+      { title: "Services | InfosecDairies Pvt Ltd" },
       {
         name: "description",
         content:
@@ -274,7 +274,7 @@ function Services() {
         <div className="mx-auto max-w-7xl px-6">
           <div className="grid items-center gap-16 md:grid-cols-2">
             <div>
-              <h2 className="mb-6 text-4xl font-bold text-white">Why choose InfosecDiaries?</h2>
+              <h2 className="mb-6 text-4xl font-bold text-white">Why choose InfosecDairies?</h2>
               <p className="text-lg leading-relaxed text-slate-300">
                 We combine deep technical expertise with practical, business-focused security
                 solutions. Our team of certified professionals brings years of experience across
