@@ -1,21 +1,20 @@
 import { useMemo, useState, useRef } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader, SiteFooter } from "@/components/site-chrome";
+import { SITE_NAME, seoHead } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 import { ArrowRight } from "lucide-react";
 
 export const Route = createFileRoute("/services")({
   component: Services,
-  head: () => ({
-    meta: [
-      { title: "Services | InfosecDairies Pvt Ltd" },
-      {
-        name: "description",
-        content:
-          "Penetration testing, red teaming, managed SOC, cloud security, threat hunting and security training.",
-      },
-    ],
-  }),
+  head: () =>
+    seoHead({
+      title: `Services | ${SITE_NAME} Pvt Ltd`,
+      description:
+        `Penetration testing, red teaming, managed SOC, cloud security, threat hunting and security training from ${SITE_NAME}.`,
+      path: "/services",
+      pageType: "CollectionPage",
+    }),
 });
 
 type CategoryId = "all" | "defensive" | "offensive" | "advisory";

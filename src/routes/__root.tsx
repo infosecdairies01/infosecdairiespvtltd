@@ -11,6 +11,7 @@ import {
 
 import appCss from "../styles.css?url";
 import logoUrl from "../assets/logo.png?url";
+import { defaultSeoMeta, siteGraphScripts } from "@/lib/seo";
 
 function NotFoundComponent() {
   return (
@@ -71,18 +72,8 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
-    meta: [
-      { charSet: "utf-8" },
-      { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "InfosecDairies | Cybersecurity for the Modern Enterprise" },
-      { name: "description", content: "InfosecDairies Pvt Ltd: penetration testing, threat hunting and 24/7 SOC services." },
-      { name: "author", content: "InfosecDairies Private Limited" },
-      { property: "og:title", content: "InfosecDairies | Cybersecurity for the Modern Enterprise" },
-      { property: "og:description", content: "Offensive-minded cybersecurity. We hunt threats before they hunt you." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
-    ],
+    meta: defaultSeoMeta,
+    scripts: siteGraphScripts(),
     links: [
       {
         rel: "stylesheet",

@@ -1,19 +1,18 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader, SiteFooter } from "@/components/site-chrome";
+import { LEGAL_NAME, SITE_NAME, seoHead } from "@/lib/seo";
 import { ArrowRight } from "lucide-react";
 
 export const Route = createFileRoute("/about")({
   component: About,
-  head: () => ({
-    meta: [
-      { title: "About | InfosecDairies Pvt Ltd" },
-      {
-        name: "description",
-        content:
-          "InfosecDairies Private Limited is a cybersecurity firm built by ethical hackers protecting modern enterprises.",
-      },
-    ],
-  }),
+  head: () =>
+    seoHead({
+      title: `About | ${SITE_NAME} Pvt Ltd`,
+      description:
+        `${LEGAL_NAME} is a cybersecurity firm built by ethical hackers protecting modern enterprises.`,
+      path: "/about",
+      pageType: "AboutPage",
+    }),
 });
 
 const values = [
