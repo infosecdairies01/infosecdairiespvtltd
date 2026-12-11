@@ -85,7 +85,7 @@ const platforms = [
     name: "BlueTeamers",
     tag: "Training",
     desc: "Hands-on Blue Team & SOC Training. Learn Detection, Threat Hunting, and Incident Response from Real Practitioners.",
-    siteUrl: "https://www.infosecdairies.io/",
+    siteUrl: "https://blueteamers.io/",
     tone: "from-cyan-600 to-blue-700",
   },
 ];
